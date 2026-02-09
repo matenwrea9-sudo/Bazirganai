@@ -1,0 +1,8 @@
+{
+  "name": "Bazirgan AI - Sales Management",
+  "description": "A comprehensive sales and debt management tool for market representatives with AI route planning and GPS tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
